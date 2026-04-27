@@ -1,4 +1,4 @@
-# Surgical VR Simulator
+# Hernia-Removal-Simulation
 
 A high-fidelity Virtual Reality (VR) surgical training simulator built with Unity. This project focuses on interactive medical procedures, specifically focusing on incision and stitching mechanics within a realistic operating room environment.
 
